@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <meta charset="utf-8">
+        <meta name = "viewport" content = "width = device-width, initial-scale=1">
+        <title>The Lab &middot; Forest Baldwin</title>
+        <link rel = "stylesheet" href = "https://fonts.googleapis.com/css2?family=VT323&display=swap">
+        <link rel="stylesheet" href= "style.css">
+    </head>
+    <body>
+        <div class = "page">
+            <header class = "top">
+                <p class="crumbs"><a href = "index.html">Home / </a> The Lab<span class="blink">&#9608;</span></p>
+                <h1 class = "page-title">The Lab</h1>
+                <p class="tagline">My home network is also my lab, real Cisco gear running the house.</p>
+                
+            </header>
+            <nav class = "menubar">
+                <a href="index.html">&gt; Home</a>
+                <a href="index.html#projects">> Projects</a>
+                <a href="lab.html" class = "current">* The Lab</a>
+                <a href="index.html#log">&gt; Updates</a>
+                <a href="contact.html">&gt; Contact</a>
+
+            </nav>
+            <section class = "window">
+                <h2 class = "bar">TOPOLOGY</h2>
+                <div class="window-body">
+                    
+                        <div class = "shot wide">Topology diagram of the whole lab (draw.io)</div>
+                    
+                </div>
+            </section>
+
+            <section class = "window">
+                <h2 class = "bar">HARDWARE</h2>
+                <div class = "window-body table-wrap">
+                    <table>
+                        <tr><th>DEVICE</th><th>MODEL</th><th>WHAT IT DOES</th></tr>
+                        <tr><td>SW3</td><td>Catalyst 3560CX</td><td>Core switch: routes between VLANs, DHCP, powers the APs</td></tr>
+                        <tr><td>WLC1</td><td>Catalyst 9800CL</td><td>Wireless controller for both APs</td></tr>
+                        <tr><td>AP1,AP2</td><td>Aironet 3802i</td><td>WiFi Access Points</td></tr>
+                        <tr><td>ISE</td><td>Cisco ISE 3.4 (VM)</td><td>Logins for the network gear (TACACS+)</td></tr>
+                        <tr><td>DOCKER</td><td>Ubuntu Server 26.04 (VM)</td><td>Uptime Kuma and Oxidized</td></tr>
+                        <tr><td>SRV1</td><td>Raspberry Pi</td><td>NAT, Pi hole DNS, NTP, syslog</td></tr>
+                        <tr><td>Home Server</td><td>Windows + Hyper-V, 48GB RAM, 50+ TB Storage </td><td>Runs the VMs</td></tr>
+                        <tr><td>AX55</td><td>TP-Link archer AX55</td><td>Internet router, backup WiFi</td></tr>
+                        <tr><td>SW1,SW2</td><td>Catalyst 2960X, 2960</td><td>Lab switches, off until needed</td></tr>
+                    </table>
+                </div>
+            </section>
+            <div class ="pair">
+                <section class = "window">
+                    <h2 class="bar">VLANs</h2>
+                    <div class = "window-body table-wrap">
+                    <table>
+                        <tr><th>VLAN</th><th>Name</th><th>Purpose</th></tr>
+                        <tr><td>10</td><td>MGMT</td><td>Network gear</td></tr>
+                        <tr><td>20</td><td>THE WIRED</td><td>wired devices</td></tr>
+                        <tr><td>30</td><td>WIFI</td><td>household WiFi</td></tr>
+                        <tr><td>40</td><td>IOT</td><td>smart devices, internet only</td></tr>
+                        <tr><td>50</td><td>GUEST</td><td>Guest WiFi, internet only</td></tr>
+                        <tr><td>60</td><td>SERVERS</td><td>Servers and VMs</td></tr>
+                        <tr><td>999</td><td>PARKING</td><td>Unused ports, shut down</td></tr>
+                        
+                    </table>
+                </div>
+                    
+
+                </section>
+                <section class = "window">
+                    <h2 class="bar">WHAT IT RUNS</h2>
+                    <div class = "window-body">
+                        <ul class = "facts">
+                            <li><b>Cisco ISE:</b> logins for the network gear</li>
+                            <li><b>Uptime Kuma:</b> Monitoring and phone alerts</li>
+                            <li><b>Oxidized:</b> hourly config backups</li>
+                            <li><b>Pi hole:</b> DNS and adblock</li>
+                            <li><b>VEEAM:</b> daily server backups</li>
+                        </ul>
+                    </div>
+                </section>
+
+            </div>
+    <footer class="foot">
+        <span>Last updated Dec 2026 &middot; hand-coded HTML</span>
+        <span>&copy; 2026 Forest Baldwin</span>
+    </footer>    
+    </div>
+    </body>
+</html>

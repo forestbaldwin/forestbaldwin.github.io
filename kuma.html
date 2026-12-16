@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <meta charset="utf-8">
+        <meta name = "viewport" content = "width = device-width, initial-scale=1">
+        <title>Uptime Kuma &middot; Forest Baldwin</title>
+        <link rel = "stylesheet" href = "https://fonts.googleapis.com/css2?family=VT323&display=swap">
+        <link rel="stylesheet" href= "style.css">
+    </head>
+    <body>
+        <div class = "page">
+            <header class = "top">
+                <p class="crumbs"><a href = "index.html">Home</a> / <a href = "index.html#projects">Projects</a> / Uptime Kuma<span class="blink">&#9608;</span></p>
+                <h1 class = "page-title">Network Monitoring with Uptime Kuma</h1>
+                <p class="tagline">A dashboard that watches the whole network and alerts my phone when something goes down</p>
+                <p class = "gear">Ubuntu Server 26.04 VM &middot; Docker &middot; Uptime Kuma 2 &middot; ntfy alerts</p>
+            </header>
+            <nav class = "menubar">
+                <a href="index.html">&gt; Home</a>
+                <a href="index.html#projects" class = "current">* Projects</a>
+                <a href="lab.html">&gt; The Lab</a>
+                <a href="index.html#log">&gt; Updates</a>
+                <a href="contact.html">&gt; Contact</a>
+
+            </nav>
+            <section class = "window">
+                <h2 class = "bar">ABOUT THIS PROJECT</h2>
+                <div class="window-body">
+                    <h3>Why I built it</h3>
+                    <p> before, I only found out something was down when someone in the house noticed. Now I'm the first who knows.</p>
+                    <h3>How it works</h3>
+                    <div class = "shot wide">Topology Diagram (draw.io) goes here</div>
+                    <ol class = "steps">
+                        <li>Built an Ubuntu VM on Hyper-V and installed Docker</li>
+                        <li>Ran Uptime Kuma in a container</li>
+                        <li>Added 14 checks (ping, ports, web pages, DNS, etc) in four groups.</li>
+                        <li>Sends alerts to my phone using ntfy.</li>
+
+                    </ol>
+                    <h3>Lessons learned</h3>
+                    <p><b>A DNS outage silenced the alerts, Kuma needed DNS to reach ntfy</b> Fixed by giving Kuma a backup DNS server</p>
+                    <p><b>The AP addresses had moved.</b> Fixed with DHCP reservations on SW3</p>
+                </div>
+            </section>
+
+            <section class = "window">
+                <h2 class = "bar">SCREENSHOTS</h2>
+                <div class = "window-body shots">
+                    <div class ="shot">Dashboard all green</div>
+                    <div class="shot">status page</div>
+                    <div class = "shot">alert on phone</div>
+                </div>
+            </section>
+            <p class = "more">Want the technical details? <a href = "#">Full config on github</a></p>
+            <nav class = "pager">
+                <a href="ise.html">&lt; prev: Cisco ISE</a>
+                <a href = "oxidized.html">next: Oxidized &gt;</a>
+            </nav>
+    
+    <footer class="foot">
+        <span>Last updated Dec 2026 &middot; hand-coded HTML</span>
+        <span>&copy; 2026 Forest Baldwin</span>
+    </footer>
+    </div>
+    </body>
+</html>

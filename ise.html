@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <meta charset="utf-8">
+        <meta name = "viewport" content = "width = device-width, initial-scale=1">
+        <title>Cisco ISE &middot; Forest Baldwin</title>
+        <link rel = "stylesheet" href = "https://fonts.googleapis.com/css2?family=VT323&display=swap">
+        <link rel="stylesheet" href= "style.css">
+    </head>
+    <body>
+        <div class = "page">
+            <header class = "top">
+                <p class="crumbs"><a href = "index.html">Home</a> / <a href = "index.html#projects">Projects</a> / Cisco Ise<span class="blink">&#9608;</span></p>
+                <h1 class = "page-title">Cisco ISE: TACACS+ Device Administration</h1>
+                <p class="tagline">One place to control who can log in to my network gear, what they can do once they're in , and a record of every command </p>
+                <p class = "gear">Cisco ISE 3.4 &middot; Catalyst 3560CX switch &middot; Catalyst 9800-CL wireless controller</p>
+            </header>
+            <nav class = "menubar">
+                <a href="index.html">&gt; Home</a>
+                <a href="index.html#projects" class = "current">* Projects</a>
+                <a href="lab.html">&gt; The Lab</a>
+                <a href="index.html#log">&gt; Updates</a>
+                <a href="contact.html">&gt; Contact</a>
+
+            </nav>
+            <section class = "window">
+                <h2 class = "bar">ABOUT THIS PROJECT</h2>
+                <div class="window-body">
+                    <h3>Why I built it</h3>
+                    <p> Every switch and controller had its own usernames and passwords. Changing a password meant loggin into each device one by onem and nothing kept track of who changed that. With ISE, logins are managed in one place and every command gets recorded.</p>
+                    <h3>How it works</h3>
+                    <div class = "shot wide">Topology Diagram (draw.io) goes here</div>
+                    <ol class = "steps">
+                        <li>Built ISE as a virtual machine on my home server.</li>
+                        <li>Pointed the switch and wireless controller at ISE. Now they ask it before letting anyone log in or run a command.</li>
+                        <li>Set up two roles. Admins can do anything, helpdesk can look around but not make changes.</li>
+                        <li>Unplugged ISE on purpose to make sure I could still get in with a local backup account.</li>
+
+                    </ol>
+                    <h3>Lessons learned</h3>
+                    <p><b>I locked myself out.</b> Turning on the new login rules cut off my access to the wireless controller. I got back in through the VM console, made a local admin account and the finished the setup. Now I always set up a way back in.</p>
+                    <p><b>The otage test found a real problem.</b> With ISE unplugged, the switch's backup account could log in but couldn't change anything. One command fixed it. Better to find that in a test than during a real outage.</p>
+                </div>
+            </section>
+
+            <section class = "window">
+                <h2 class = "bar">SCREENSHOTS</h2>
+                <div class = "window-body shots">
+                    <div class ="shot">Who logged in (ISE live log)</div>
+                    <div class="shot">Every command, recorded</div>
+                    <div class = "shot">Help desk blocked from making changes</div>
+                </div>
+            </section>
+            <p class = "more">Want the technical details? <a href = "#">Full config on github</a></p>
+            <nav class = "pager">
+                <a href="index.html#projects">&lt; all projects</a>
+                <a href = "kuma.html">next: Uptime Kuma &gt;</a>
+            </nav>
+    <footer class="foot">
+        <span>Last updated Dec 2026 &middot; hand-coded HTML</span>
+        <span>&copy; 2026 Forest Baldwin</span>
+    </footer>    
+    </div>
+    </body>
+</html>

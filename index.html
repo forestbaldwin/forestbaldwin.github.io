@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <meta charset="utf-8">
+        <meta name = "viewport" content = "width = device-width, initial-scale=1">
+        <title>Forest Baldwin</title>
+        <link rel = "stylesheet" href = "https://fonts.googleapis.com/css2?family=VT323&display=swap">
+        <link rel="stylesheet" href= "style.css">
+    </head>
+    <body>
+        <div class = "page">
+            <header class = "top">
+                <h1> FOREST BALDWIN</h1>
+                <p class = "tagline">IT Communications Technician &middot; CCNA</p>
+            </header>
+            <div class = "columns">
+                <aside class = "sidebar">
+                    <section class = "window">
+                        <h2 class = "bar">MENU</h2>
+                        <div class = "window-body">
+                        
+                                <nav class = "menu">
+                                    <a href = "#about" class = "current">* Home<span> about me (you are here)</span></a>
+                                    <a href = "#projects">&gt; Projects<span>what I've built</span></a>
+                                    <a href= "lab.html">&gt; The Lab<span>the network behind it all</span></a>
+                                    <a href = "#log">&gt; Updates<span>what's new</span></a>
+                                    <a href = "contact.html">&gt; Contact<span>how to reach me</span></a>
+
+                                </nav>
+                        
+                        </div>
+                    </section>
+                    <section class = "window">
+                        <h2 class = "bar">CERTIFICATIONS</h2>
+                        <div class = "window-body">
+                            <div class="badges">
+                                <span class = "badge ccna">CCNA</span>
+                                <span class = "badge secplus">SECURITY+</span>
+                                <span class = "badge netplus">NETWORK+</span>
+                                <span class = "badge aplus">A+</span>
+
+                            </div>
+                        </div>
+                    </section>
+                    <section class = "window">
+                        <h2 class = "bar">WEBRING</h2>
+                        <div class = "window-body">
+                            <p><a href="#">&lt; prev</a> &middot; [WEBRING] &middot; <a href="#">next &gt;</a></p>
+                        </div>
+                    </section>
+                </aside>
+
+                <main class = "content">
+                    
+                    <section class ="window" id = "about">
+                        <h2 class = "bar">ABOUT ME</h2>
+                        <div class = "window-body">
+                            <p>Hi, I'm Forest. My home lab is also my home network, so when I break something, the whole house knows. This site is where I write about what I've built, what broke and what it taught me.</p>
+                            <ul class="facts">
+                                <li><b>Job:</b> IT Communications Technician (cabling, rack installs, phone systems, network troubleshooting)</li>
+                                <li><b>Experience:</b> about 3 years in IT</li>
+                                <li><b>Education:</b> B.S. in Information Technology, Northern Kentucky University (2021)</li>
+                                <li><b>Certifications:</b> CCNA, Security+, Network+, A+</li>
+                                <li><b>In the lab:</b> Cisco ISE, Catalyst 9800 Wireless, monitoring and config backups</li>
+                            </ul>
+                        </div>
+                    </section>
+                    <section class ="window" id = "projects">
+                        <h2 class = "bar">PROJECTS</h2>
+                        <div class = "window-body">
+                            <div class="cards">
+                                <article class = "card">
+                                    <h3>Cisco ISE: TACACS+ Device Administration</h3>
+                                    <p class="card-sub">Cisco ISE 3.4 &middot; TACACS+ logins for a Catalyst switch and 9800 WLC</p>
+                                    <p>Full admin vs. read-only helpdesk, per-command authorization, and a tested failover to local accounts.</p>
+                                    <div class="card-foot"><span>Finished Nov 2026</span><a href="ise.html"> read more &gt;</a></div>
+                                </article><article class = "card">
+                                    <h3>Network Monitoring with Uptime Kuma</h3>
+                                    <p class="card-sub">14 checks across the network &middot; alerts to my phone (ntfy)</p>
+                                    <p>Ping, port, web, and DNS checks in Docker. Failure tests found that a DNS outage silenced the alerts, and I fixed it.</p>
+                                    <div class="card-foot"><span>Finished Dec 2026</span><a href="kuma.html"> read more &gt;</a></div>
+                                </article>
+                                <article class = "card">
+                                    <h3>Automatic Config Backups with Oxidized</h3>
+                                    <p class="card-sub">Hourly config backups into Git, with diffs</p>
+                                    <p>Every config change on the switch and controller saved as a version, collected by a read-only account.</p>
+                                    <div class="card-foot"><span>Finished Dec 2026</span><a href="oxidized.html"> read more &gt;</a></div>
+                                </article>
+                                <article class = "card building">
+                                    <h3>802.1X and Wi-Fi with Cisco ISE</h3>
+                                    <p>Coming soon: Active Directory, 802.1X and MAB on the switch, and Wi-Fi authentication by ISE.</p>
+                                    <div class="card-foot"><span>UNDER CONSTRUCTION</span></div>
+                                </article>
+                            </div>
+                        </div>
+                    </section>
+                    <section class ="window" id = "log">
+                        <h2 class = "bar">LATEST UPDATES</h2>
+                        <div class = "window-body">
+                            <ul class= "updates">
+                                <li><span>Dec 9:</span> Oxidized now backs up SW3 and WLC1 to Git every hour.</li>
+                                <li><span>Dec 8:</span> Phone alerts now get through even while DNS is down</li>
+                                <li><span>Dec 8:</span> Uptime Kuma is watching 14 checks across the network</li>
+                                <li><span>Dec 7:</span> New docker host online, running Ubuntu Server.</li>
+                                <li><span>Dec 6:</span> ISE testing: found and fixed a gap in SW3 local account fallback</li>
+                                
+                            </ul>
+                        </div>
+                    </section>
+                </main>
+        </div>
+    <footer class="foot">
+        <span>Last updated Dec 2026 &middot; hand-coded HTML</span>
+        <span>&copy; 2026 Forest Baldwin</span>
+    </footer>
+    </div>
+    </body>
+</html>
