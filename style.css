@@ -160,7 +160,7 @@ a:hover {
 
 }
 .card { 
-    flex: 1 1 280px;
+    flex: 1 1 230px;
     display: flex;
     flex-direction: column;
     gap: 6px;
