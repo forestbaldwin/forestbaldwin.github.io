@@ -382,3 +382,6 @@ th {
         padding: 16px;
     }
 }
+.shot {flex-direction: comlumn; gap: 6px;}
+.shot a {flex-direction: column; gap:6px;}
+.shot img {width:100%; height: auto; display: block;}
