@@ -123,8 +123,9 @@ a:hover {
     font-size: 19px;
 }
 .ccna {
-    color: #c58cff;
-    background-color: #221333;
+
+    color: #5ee7ff;
+    background-color:#032530 ;
 
 }
 .secplus{
@@ -133,8 +134,8 @@ a:hover {
 
 }
 .netplus {
-    color: #5ee7ff;
-    background-color:#032530 ;
+    color: #c58cff;
+    background-color: #221333;
 }
 .aplus {
     color: #39ff6a;
