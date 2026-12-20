@@ -385,3 +385,10 @@ th {
 .shot {flex-direction: comlumn; gap: 6px;}
 .shot a {flex-direction: column; gap:6px;}
 .shot img {width:100%; height: auto; display: block;}
+.secret { margin:4px 0 0; text-align: right;}
+.secret a {color:#2f8a4c; text-decoration: none;font-size: 16px;text-shadow: 0 0 6px rgba(57, 255, 106, .6);animation: pulse 3s ease-in-out infinite;}
+.secret a:hover{color: #39ff6a;text-shadow: 0 0 10px rgba(57, 255, 106, .9);}
+@keyframes pulse {
+    0%, 100% {opacity: .45;}
+    50% {opacity: 1;}
+}
