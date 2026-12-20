@@ -6,6 +6,7 @@
         <title>Cisco ISE &middot; Forest Baldwin</title>
         <link rel = "stylesheet" href = "https://fonts.googleapis.com/css2?family=VT323&display=swap">
         <link rel="stylesheet" href= "style.css">
+        <link rel="icon" href="favicon.png">
     </head>
     <body>
         <div class = "page">
@@ -38,8 +39,9 @@
 
                     </ol>
                     <h3>Lessons learned</h3>
-                    <p><b>I locked myself out.</b> Turning on the new login rules cut off my access to the wireless controller. I got back in through the VM console, made a local admin account and the finished the setup. Now I always set up a way back in.</p>
-                    <p><b>The otage test found a real problem.</b> With ISE unplugged, the switch's backup account could log in but couldn't change anything. One command fixed it. Better to find that in a test than during a real outage.</p>
+                    <p><b>I locked myself out.</b> Turning on the new login rules cut off my access to the wireless controller. I got back in through the VM console, made a local admin account and then finished the setup. Now I always set up a way back in.</p>
+                    <p><b>the outage test found a real problem.</b> With ISE unplugged, the switch's backup account could log in but couldn't change anything. One command fixed it. Better to find that in a test than during a real outage.</p>
+                    <p><b>Oxidized monitoring flooding ISE logs:</b>Kuma checks ISE TACACS port every 30 secs, ISE was logging every check as failing from an unknown device. I added a filter to stop the failures from getting logged, but kept the check running.</p>
                 </div>
             </section>
 
