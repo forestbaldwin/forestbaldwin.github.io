@@ -41,14 +41,14 @@
                     <h3>Lessons learned</h3>
                     <p><b>I locked myself out.</b> Turning on the new login rules cut off my access to the wireless controller. I got back in through the VM console, made a local admin account and then finished the setup. Now I always set up a way back in.</p>
                     <p><b>the outage test found a real problem.</b> With ISE unplugged, the switch's backup account could log in but couldn't change anything. Setting privilege to 15 on the local user account fixed it.</p>
-                    <p><b>Oxidized monitoring flooding ISE logs:</b>Kuma checks ISE TACACS port every 30 secs, ISE was logging every check as failing from an unknown device. I added a filter to stop the failures from getting logged, but kept the check running.</p>
+                    <p><b>Kuma monitoring flooding ISE logs:</b>Kuma checks ISE TACACS port every 30 secs, ISE was logging every check as failing from an unknown device. I added a filter to stop the failures from getting logged, but kept the check running.</p>
                 </div>
             </section>
 
             <section class = "window">
                 <h2 class = "bar">SCREENSHOTS (click to enlarge)</h2>
                 <div class = "window-body shots">
-                    <div class ="shot"><a href="images/iselivelogs.png"><img src="images/iselivelogs.png" alt="ISE LIVE LOG"></image></a><span>ISE accounts and policies</span></div>
+                    <div class ="shot"><a href="images/iselivelogs.png"><img src="images/iselivelogs.png" alt="ISE LIVE LOG"></image></a><span>Every login, pass or fail</span></div>
                     <div class="shot"><a href = "images/allcommandsrecord.png"><img src="images/allcommandsrecord.png" alt="ISE commands accounting report"></image></a><span>every command recorded</span></div>
                     <div class = "shot"><a href = "images/helpdeskblocked.png"><img src = "images/helpdeskblocked.png" alt = "ISE refusing a command"></image></a><span>ISE refusing a command</span></div>
                 </div>
